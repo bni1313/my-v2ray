@@ -189,4 +189,6 @@ trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?allowInsecure
 trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?allowInsecure=1&sni=qwec35.sadmartini.com#%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#JP_speednode_0047
 trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301/?type=tcp&security=tls&sni=qwec35.sadmartini.com&allowInsecure=1#%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&type=tcp#SG
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443/?type=ws&host=zhilegelian444.bpca2026.top&path=%2Fimages&security=tls&sni=zhilegelian444.bpca2026.top&allowInsecure=1#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#BE
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&path=/#US
